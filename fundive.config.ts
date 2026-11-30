@@ -68,6 +68,16 @@ export const siteConfig = defineConfig({
     radio: false,
     push: true,
     broadcast: true,
+    // The crowdsourced ocean-data features, each a homepage tile of its own.
+    // On unless set to false: the almanac (conditions and wildlife), the coral
+    // tracker, bathymetry (dive-site seafloor maps, administrators only for
+    // now), and the trash tracker. Their records are kept in our own database
+    // until each project's central database exists:
+    // https://github.com/fundive/fundive/blob/main/docs/ocean-data.md
+    almanac: true,
+    coralTracker: true,
+    bathymetry: true,
+    trashTracker: true,
   },
 
   business: {
