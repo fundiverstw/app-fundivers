@@ -1,7 +1,12 @@
 # Upgrade to fundive v0.3.0: separate ocean-data projects
 
-> **Not done yet.** Production still runs fundive v0.2.1. Follow the steps below
-> to upgrade it to v0.3.0.
+> **Done 2026-11-30**, following the steps below. The dry run listed only
+> `20261129100000_trash_logs.sql`. The number of rows in `trash_logs` matched
+> the number of readings counted in step 3. Their review status was kept, and no
+> Almanac records were deleted. The app was deployed straight after the
+> migration. The edge functions and the push worker were deployed next, and push
+> notifications are still off. The signed-in checks below were not part of the
+> upgrade and still need to be done by hand.
 
 FunDive now has four separate ocean-data projects: the Almanac, Bathymetry, the
 Coral Tracker and the Trash Tracker. Each has its own setting in
