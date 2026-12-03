@@ -29,9 +29,11 @@ export const siteConfig = defineConfig({
   urls: {
     site: 'https://www.fundiverstw.com',
     app: 'https://app.fundiverstw.com',
-    // Optional: your website's page for one event, `{id}` = the event id. Omit
-    // to share the app's own registration page.
-    eventPage: 'https://www.fundiverstw.com/events/{id}',
+    // Optional: your website's page for one event, `{id}` = the event id. It
+    // may also use {shortId} (the id's first eight characters) in place of
+    // {id}, {date} (first day, YYYY-MM-DD) and {kind} (course, trip, dive or
+    // adventure). Omit to share the app's own registration page.
+    eventPage: 'https://www.fundiverstw.com/events/{date}-{kind}-{shortId}',
   },
 
   locale: {
