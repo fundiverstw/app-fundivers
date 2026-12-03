@@ -3,6 +3,12 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "fundive": "github:fundive/fundive#v0.3.0"
+    "fundive": "github:fundive/fundive#6b933ea6fd3fbf3e4a53e8053adaf27e35e8a397"
+  },
+  "overrides": {
+    "ws": "^8.23.1",
+    "workbox-build": {
+      "glob": "^14.0.7"
+    }
   }
 }
