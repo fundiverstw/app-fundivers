@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "fundive": "github:fundive/fundive#6b933ea6fd3fbf3e4a53e8053adaf27e35e8a397"
+    "fundive": "github:fundive/fundive#v0.4.0"
   },
   "overrides": {
     "ws": "^8.23.1",
