@@ -13,4 +13,3 @@ crons = ["0 2 * * *", "*/15 * * * *"]
 VAPID_SUBJECT = "mailto:fundiverstw@gmail.com"
 ALLOWED_ORIGINS = "https://app.fundiverstw.com"
 TIMEZONE = "Asia/Taipei"
-CURRENCY = "TWD"
