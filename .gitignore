@@ -5,6 +5,8 @@ dist
 .env.*.local
 backups/
 .wrangler/
+# The Supabase CLI's local cache: its version check and the linked project.
+supabase/.temp/
 
 # Local scratch: notes, proposals, backups of old env files.
 ignore/
